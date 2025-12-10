@@ -17,7 +17,7 @@ table{
 
 }
 table td:first-of-type{
-   background-image: url(blue\ \(صغير\).jpg);
+   background-image: url(foto/blue\ \(صغير\).jpg);
    width: 280px;
    background-size: cover;
    border-radius: 16px 0 0 16px;
